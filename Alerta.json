@@ -1,0 +1,6 @@
+{
+  "mostrarAlerta": true,
+  "titulo": "📢 Anuncio Importante",
+  "mensaje": "Hemos actualizado nuestros servidores para mejorar el rendimiento. ¡Gracias por tu paciencia!",
+  "esCancelable": true
+}
